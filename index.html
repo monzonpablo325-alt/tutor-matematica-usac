@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#122820">
+    <title>Tutor de Matemática Básica</title>
+    <link rel="stylesheet" href="./estilos.css">
+    <script type="module" src="./src/interfaz.mjs"></script>
+  </head>
+  <body>
+    <header class="encabezado">
+      <a class="marca" href="./" aria-label="Inicio del tutor de Matemática Básica">
+        <span class="icono" aria-hidden="true">∑</span>
+        <span class="nombre">Tutor de Matemática Básica</span>
+      </a>
+      <span class="contexto">Proyecto estudiantil para la USAC</span>
+    </header>
+
+    <main class="espacio">
+      <div class="introduccion">
+        <p class="materia">Matemática Básica · Álgebra</p>
+        <h1>Practica ecuaciones</h1>
+        <p>Resuelve a tu ritmo. Pide una pista cuando te atores y comprueba tus respuestas antes de ver la solución.</p>
+      </div>
+
+      <div class="paneles">
+        <nav class="ejercicios" aria-labelledby="titulo-ejercicios">
+          <h2 id="titulo-ejercicios">Ejercicios</h2>
+          <p id="progreso" class="progreso" role="status"></p>
+          <div id="lista-ejercicios" class="lista-ejercicios"></div>
+        </nav>
+
+        <section class="tutor" aria-labelledby="titulo-tutor">
+          <header class="cabecera-tutor">
+            <h2 id="titulo-tutor">Sesión de práctica</h2>
+            <p id="enunciado">Cargando ejercicios…</p>
+          </header>
+
+          <div id="conversacion" class="conversacion" role="log" aria-label="Conversación de práctica" aria-live="polite"></div>
+
+          <form id="respuesta" class="respuesta" autocomplete="off">
+            <div class="acciones">
+              <button type="button" id="pedir-pista" class="secundario" disabled>Pedir pista</button>
+              <button type="button" id="ver-solucion" class="secundario" disabled>Ver explicación</button>
+            </div>
+            <label for="soluciones">Tus soluciones</label>
+            <div class="envio">
+              <input type="text" id="soluciones" aria-describedby="formato" maxlength="160" placeholder="Por ejemplo, −3, 1/2" required disabled>
+              <button type="submit" id="comprobar" class="primario" disabled>Comprobar</button>
+            </div>
+            <p id="formato">Separa las soluciones con comas. Si no hay raíces reales, escribe «sin solución».</p>
+          </form>
+        </section>
+      </div>
+      <noscript><p>Activa JavaScript para usar el tutor.</p></noscript>
+    </main>
+  </body>
+</html>

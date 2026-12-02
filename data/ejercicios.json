@@ -1,0 +1,90 @@
+[
+  {
+    "id": "lineal-entera",
+    "tema": "Ecuación lineal",
+    "enunciado": "Resuelve 3x − 12 = 0.",
+    "ecuacion": { "numerador": [-12, 3] },
+    "pistas": [
+      "Aplica la misma operación a ambos lados para eliminar el término constante.",
+      "Cuando tengas 3x en un lado, divide ambos lados por el coeficiente de x."
+    ],
+    "explicacion": "Sumar 12 a ambos lados da 3x = 12. Dividir por 3 da x = 4. Al sustituir, 3(4) − 12 = 0."
+  },
+  {
+    "id": "lineal-fraccion",
+    "tema": "Ecuación lineal con solución fraccionaria",
+    "enunciado": "Resuelve 6x + 9 = 0.",
+    "ecuacion": { "numerador": [9, 6] },
+    "pistas": [
+      "Resta el término constante en ambos lados y fíjate en el signo que queda.",
+      "Divide por el coeficiente de x y reduce la fracción resultante."
+    ],
+    "explicacion": "Restar 9 a ambos lados da 6x = −9. Dividir por 6 da x = −9/6 = −3/2. La sustitución da 6(−3/2) + 9 = 0."
+  },
+  {
+    "id": "cuadratica-dos-raices",
+    "tema": "Factorización de una cuadrática",
+    "enunciado": "Encuentra todas las soluciones reales de x² − x − 12 = 0.",
+    "ecuacion": { "numerador": [-12, -1, 1] },
+    "pistas": [
+      "Busca dos enteros cuyo producto sea −12 y cuya suma sea −1.",
+      "Escribe la expresión como un producto de dos factores e iguala cada factor a cero."
+    ],
+    "explicacion": "Los enteros −4 y 3 suman −1 y multiplican −12. Así, x² − x − 12 = (x − 4)(x + 3). El producto es cero si x = 4 o x = −3."
+  },
+  {
+    "id": "cuadratica-fraccion",
+    "tema": "Cuadrática con una raíz fraccionaria",
+    "enunciado": "Encuentra todas las soluciones reales de 2x² + x − 6 = 0.",
+    "ecuacion": { "numerador": [-6, 1, 2] },
+    "pistas": [
+      "Si factorizas por agrupación, busca dos enteros que sumen 1 y multipliquen 2(−6).",
+      "Separa el término x con esos enteros. Después de agrupar, iguala cada factor a cero."
+    ],
+    "explicacion": "Como 4 + (−3) = 1 y 4(−3) = −12, reescribimos 2x² + 4x − 3x − 6 = 2x(x + 2) − 3(x + 2) = (2x − 3)(x + 2). Las soluciones son x = 3/2 y x = −2."
+  },
+  {
+    "id": "cuadratica-doble",
+    "tema": "Raíz doble",
+    "enunciado": "Encuentra todas las soluciones reales distintas de 4x² + 12x + 9 = 0.",
+    "ecuacion": { "numerador": [9, 12, 4] },
+    "pistas": [
+      "Comprueba si el primer y el último término son cuadrados perfectos.",
+      "Revisa si el término del medio es el doble del producto de las bases. Si lo es, basta con igualar la base del cuadrado a cero."
+    ],
+    "explicacion": "La expresión es (2x + 3)² porque 2(2x)(3) = 12x. El cuadrado vale cero exactamente cuando 2x + 3 = 0. La única solución real distinta es x = −3/2."
+  },
+  {
+    "id": "cuadratica-sin-raices",
+    "tema": "Cuadrática sin raíces reales",
+    "enunciado": "Determina si la ecuación x² + 4x + 5 = 0 tiene soluciones reales.",
+    "ecuacion": { "numerador": [5, 4, 1] },
+    "pistas": [
+      "Completa el cuadrado a partir de los términos x² + 4x.",
+      "Usa el menor valor posible de un cuadrado real para decidir si la suma puede valer cero."
+    ],
+    "explicacion": "Como x² + 4x + 5 = (x + 2)² + 1 y todo cuadrado real es mayor o igual que cero, la expresión siempre vale al menos 1. No hay soluciones reales."
+  },
+  {
+    "id": "racional-raiz-excluida",
+    "tema": "Ecuación racional y restricción de dominio",
+    "enunciado": "Resuelve (x² − x − 6)/(x − 3) = 0 en los números reales.",
+    "ecuacion": { "numerador": [-6, -1, 1], "denominador": [-3, 1] },
+    "pistas": [
+      "Comienza identificando qué valor dejaría el denominador en cero.",
+      "Factoriza el numerador y conserva únicamente las raíces para las que la fracción está definida."
+    ],
+    "explicacion": "El denominador exige x ≠ 3. El numerador (x − 3)(x + 2) se anula en x = 3 y x = −2. Solo x = −2 pertenece al dominio y hace que la fracción sea cero."
+  },
+  {
+    "id": "racional-sin-solucion",
+    "tema": "Ecuación racional sin solución",
+    "enunciado": "Resuelve (2x − 6)/(x − 3) = 0 en los números reales.",
+    "ecuacion": { "numerador": [-6, 2], "denominador": [-3, 1] },
+    "pistas": [
+      "Antes de simplificar, escribe la restricción que impone el denominador original.",
+      "Extrae el factor común del numerador y analiza qué valor toma la fracción en el dominio permitido."
+    ],
+    "explicacion": "El denominador exige x ≠ 3. Para todo x de ese dominio, 2x − 6 = 2(x − 3) y la fracción se simplifica a 2. El único cero del numerador, x = 3, está fuera del dominio. No hay soluciones reales."
+  }
+]
